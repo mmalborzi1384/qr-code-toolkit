@@ -1,0 +1,62 @@
+<resources>
+	<string-array name="barcode_formats_names">
+		<item>Aztec</item>
+		<item>Codabar</item>
+		<item>CODE 39</item>
+		<item>CODE 39 EXT</item>
+		<item>CODE 32</item>
+		<item>PZN</item>
+		<item>CODE 93</item>
+		<item>CODE 128</item>
+		<item>DATA BAR OMNI</item>
+		<item>DATA BAR STK</item>
+		<item>DATA BAR LTD</item>
+		<item>DATA BAR EXPANDED</item>
+		<item>DATA BAR EXP STK</item>
+		<item>DATA MATRIX</item>
+		<item>DX FILM EDGE</item>
+		<item>EAN 8</item>
+		<item>EAN 13</item>
+		<item>ITF</item>
+		<item>MaxiCode</item>
+		<item>PDF 417</item>
+		<item>Telepen</item>
+		<item>Telepen Alpha</item>
+		<item>Telepen Numeric</item>
+		<item>QR CODE</item>
+		<item>MICRO QR CODE</item>
+		<item>rMQR CODE</item>
+		<item>UPC A</item>
+		<item>UPC E</item>
+	</string-array>
+	<string-array name="barcode_formats_values">
+		<item>Aztec</item>
+		<item>Codabar</item>
+		<item>Code39</item>
+		<item>Code39Ext</item>
+		<item>Code32</item>
+		<item>PZN</item>
+		<item>Code93</item>
+		<item>Code128</item>
+		<item>DataBarOmni</item>
+		<item>DataBarStk</item>
+		<item>DataBarLtd</item>
+		<item>DataBarExp</item>
+		<item>DataBarExpStk</item>
+		<item>DataMatrix</item>
+		<item>DXFilmEdge</item>
+		<item>EAN8</item>
+		<item>EAN13</item>
+		<item>ITF</item>
+		<item>MaxiCode</item>
+		<item>PDF417</item>
+		<item>Telepen</item>
+		<item>TelepenAlpha</item>
+		<item>TelepenNumeric</item>
+		<item>QRCode</item>
+		<item>MicroQRCode</item>
+		<item>RMQRCode</item>
+		<item>UPCA</item>
+		<item>UPCE</item>
+	</string-array>
+</resources>

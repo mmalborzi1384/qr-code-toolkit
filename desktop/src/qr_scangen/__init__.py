@@ -1,0 +1,1 @@
+from .scangen import main

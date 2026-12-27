@@ -1,0 +1,53 @@
+app-id: tech.emendir.QR-ScanGen
+runtime: org.kde.Platform
+runtime-version: "6.11"
+sdk: org.kde.Sdk
+base: com.riverbankcomputing.PyQt.BaseApp
+base-version: "6.11"
+command: qr-scangen
+rename-icon: Icon
+finish-args:
+  - --socket=x11 # run through XWayland so focus claim and clipboard push work while unfocused
+  - --env=QT_QPA_PLATFORM=xcb
+  - --share=ipc
+  - --device=all # for camera via opencv
+build-options:
+  env:
+    - BASEAPP_REMOVE_WEBENGINE=1
+cleanup-commands:
+  - /app/cleanup-BaseApp.sh
+cleanup:
+  - /lib/girepository-1.0
+  - /share/doc
+  - /share/gir-1.0
+  - /share/man
+  - "*.la"
+  - "*.a"
+modules:
+  - name: ImageMagick
+    buildsystem: autotools
+    sources:
+      - type: archive
+        url: https://github.com/ImageMagick/ImageMagick/archive/refs/tags/7.1.2-29.tar.gz
+        sha256: b05924ad73c6932ba62c9b32f338f0619b90b767162c8b767f3566556187a284
+  - name: libzbar
+    buildsystem: autotools
+    sources:
+      - type: archive
+        url: https://linuxtv.org/downloads/zbar/zbar-0.23.93.tar.gz
+        sha256: 78ae427a529f0399561bc198de5c2c7ca3f11d05fa9e903e65e501168433d218
+  - generated_modules/python3-modules-auto.yml
+  - name: qr-scangen
+    buildsystem: simple
+    build-commands:
+      - pip3 install --no-build-isolation --prefix=/app --no-deps .
+      - install -D packaging/build_runners/share/${FLATPAK_ID}.desktop -t /app/share/applications/
+      - install -D packaging/build_runners/flatpak/metainfo/${FLATPAK_ID}.metainfo.xml -t /app/share/metainfo/
+      - install -D src/qr_scangen/Icon.svg -t /app/share/icons/hicolor/scalable/apps/
+    # sources:
+    #   - type: git
+    #     url: https://github.com/emendir/QR-ScanGen
+    #     tag: v2.1.0
+    sources:
+      - type: dir
+        path: ../../../..

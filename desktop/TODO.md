@@ -1,0 +1,2 @@
+- [ ] debug file save not working properly on flatpak Ubuntu 26.04
+    - probably a flatpak problem with FreeDesktop portal

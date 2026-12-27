@@ -1,0 +1,18 @@
+# 2026-12-17 18:32:49
+numpy==2.5.5
+opencv-python==5.1.0.95
+packaging==26.3
+pathspec==1.1.1
+pillow==10.4.0
+pyperclip==1.11.0
+PyQt6==6.12.1
+PyQt6-Qt6==6.12.1
+PyQt6_sip==13.13.1
+pywifi==1.1.12
+pyzbar==0.1.9
+qrcode==8.3.1
+scikit-build==1.0.1
+scikit_build_core==1.2.0
+sdbus==0.14.3
+sdbus-networkmanager==2.0.0
+setuptools==84.2.1

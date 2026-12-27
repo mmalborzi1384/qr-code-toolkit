@@ -1,0 +1,4 @@
+<full-backup-content>
+	<include domain="root" path="."/>
+	<include domain="database" path="history.db"/>
+</full-backup-content>

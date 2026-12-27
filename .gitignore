@@ -1,0 +1,36 @@
+# Python / Desktop
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+.venv/
+venv/
+env/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Android / Gradle / Mobile
+.gradle/
+local.properties
+*.jks
+*.keystore
+*.apk
+*.aab
+mobile/app/build/
+mobile/build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+*~

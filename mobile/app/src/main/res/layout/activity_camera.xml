@@ -1,0 +1,41 @@
+<merge
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	xmlns:app="http://schemas.android.com/apk/res-auto">
+	<androidx.camera.view.PreviewView
+		android:id="@+id/camera_view"
+		android:layout_width="match_parent"
+		android:layout_height="match_parent"
+		app:scaleType="fillCenter"/>
+	<de.markusfisch.android.binaryeye.widget.DetectorView
+		android:id="@+id/detector_view"
+		android:layout_width="match_parent"
+		android:layout_height="match_parent"/>
+	<androidx.coordinatorlayout.widget.CoordinatorLayout
+		android:id="@+id/main"
+		android:layout_width="match_parent"
+		android:layout_height="match_parent"
+		android:fitsSystemWindows="@bool/fitsSystemWindows">
+		<include layout="@layout/toolbar"/>
+		<SeekBar
+			android:id="@+id/zoom"
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:layout_gravity="bottom|start"
+			android:layout_marginBottom="16dp"
+			android:layout_marginEnd="88dp"
+			android:layout_marginStart="16dp"
+			android:padding="24dp"/>
+		<com.google.android.material.floatingactionbutton.FloatingActionButton
+			style="@style/FAB"
+			android:id="@+id/flash"
+			android:contentDescription="@string/toggle_flash"
+			android:src="@drawable/ic_action_flash"/>
+		<com.google.android.material.floatingactionbutton.FloatingActionButton
+			style="@style/FAB"
+			android:id="@+id/cancel_sequence"
+			android:layout_marginBottom="@dimen/fab_clearance"
+			android:contentDescription="@string/cancel_sequence"
+			android:src="@drawable/ic_action_remove"
+			android:visibility="gone"/>
+	</androidx.coordinatorlayout.widget.CoordinatorLayout>
+</merge>

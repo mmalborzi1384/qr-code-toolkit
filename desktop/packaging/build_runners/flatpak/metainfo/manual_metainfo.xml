@@ -1,0 +1,33 @@
+<summary>
+Scan and generate QR-codes
+</summary>
+<screenshots>
+  <screenshot type="default">
+    <image>https://raw.githubusercontent.com/emendir/QR-ScanGen/v2.2.1/docs/media/QR-ScanGen-Light.png</image>
+    <caption>screenshot of QR-ScanGen</caption>
+  </screenshot>
+  <screenshot>
+    <image>https://raw.githubusercontent.com/emendir/QR-ScanGen/v2.2.1/docs/media/QR-ScanGen-Dark.png</image>
+    <caption>screenshot of QR-ScanGen in Dark Theme</caption>
+  </screenshot>
+</screenshots>
+<icon type="stock">tech.emendir.QR-ScanGen</icon>
+<categories>
+  <category>Utility</category>
+</categories>
+
+<keywords>
+  <keyword>qr</keyword>
+  <keyword>code</keyword>
+  <keyword>scan</keyword>
+  <keyword>scanner</keyword>
+  <keyword>generate</keyword>
+  <keyword>generator</keyword>
+  <keyword>create</keyword>
+  <keyword>creator</keyword>
+</keywords>
+
+<branding>
+  <color type="primary" scheme_preference="light">#a0c800</color>
+  <color type="primary" scheme_preference="dark">#2d4100</color>
+</branding>
